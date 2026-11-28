@@ -1,0 +1,11 @@
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\bin\Debug\WcfChatServer.exe.config
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\bin\Debug\WcfChatServer.exe
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\bin\Debug\WcfChatServer.pdb
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\bin\Debug\WcfChatLibrary.dll
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\bin\Debug\WcfChatLibrary.pdb
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\obj\Debug\WcfChatServer.csproj.AssemblyReference.cache
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\obj\Debug\WcfChatServer.csproj.CoreCompileInputs.cache
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\obj\Debug\WcfChatS.32BA3395.Up2Date
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\obj\Debug\WcfChatServer.exe
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\obj\Debug\WcfChatServer.pdb
+C:\Users\Masha\source\repos\Lab5\WcfChatServer\obj\Debug\WcfChatServer.exe.config

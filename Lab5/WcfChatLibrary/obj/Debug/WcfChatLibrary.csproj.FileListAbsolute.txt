@@ -1,0 +1,6 @@
+C:\Users\Masha\source\repos\Lab5\WcfChatLibrary\bin\Debug\WcfChatLibrary.dll
+C:\Users\Masha\source\repos\Lab5\WcfChatLibrary\bin\Debug\WcfChatLibrary.pdb
+C:\Users\Masha\source\repos\Lab5\WcfChatLibrary\obj\Debug\WcfChatLibrary.csproj.AssemblyReference.cache
+C:\Users\Masha\source\repos\Lab5\WcfChatLibrary\obj\Debug\WcfChatLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Masha\source\repos\Lab5\WcfChatLibrary\obj\Debug\WcfChatLibrary.dll
+C:\Users\Masha\source\repos\Lab5\WcfChatLibrary\obj\Debug\WcfChatLibrary.pdb
